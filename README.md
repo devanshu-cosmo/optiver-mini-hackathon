@@ -3,7 +3,7 @@
 This project implements a real-time arbitrage strategy developed during the **Optiver Mini Hackathon in Aachen (11 November 2025)**.  
 Our team — **Christian Fidler**, **Raphael Egging**, and **Devanshu Sharma** — built and deployed a Python-based trading system on Optiver’s **OptiBook** simulation platform with the objective of maximizing PnL through cross-market arbitrage.
 
-The strategy operates on two synthetic markets (`PHILIPS_A` and `PHILIPS_B`) and continuously seeks pricing discrepancies while respecting position limits, order-book liquidity, and fill dynamics.
+The strategy operates on two synthetic stocks (`PHILIPS_A` and `PHILIPS_B`) listed on two markets and continuously seeks pricing discrepancies while respecting position limits, order-book liquidity, and fill dynamics.
 
 ---
 
